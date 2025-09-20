@@ -1,0 +1,15 @@
+[package]
+name = "reverse-proxy"
+version = "0.1.0"
+edition = "2021"
+[[bin]]
+name = "reverse-proxy"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+hyper = { version = "1.7.0", features = ["full"] }
+hyper-util =  { version = "0.1.17", features = ["full"] }
+bytes = "1.10.1"
+
+
